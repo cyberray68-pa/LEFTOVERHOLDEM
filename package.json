@@ -1,0 +1,19 @@
+{
+  "name": "leftover-rays-holdem",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server/index.js",
+    "start": "node src/server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  },
+  "description": "This is a small, working Texas Hold'em starter project: - Node/Express server - WebSocket realtime table state - Client renders: table background, dealer (20-frame spritesheet), cards (grid sheet), chips - Shared game engine (deck, hand phases, betting actions)",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
